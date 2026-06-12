@@ -1,0 +1,48 @@
+    body
+    {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient( 180deg,  #0a0f2e, #0d2137, #0a1628);
+    }
+    
+
+    .blur1 
+    {
+        position: absolute;
+        height: 200px;
+        width: 200px;
+        background-color:  #0ea5e9 ;
+        filter: blur(100px);
+        z-index: 0;
+        opacity: 70%;
+    }
+    .blur2
+    {
+       
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 350px;
+        width: 350px;
+        background-color:  #0ea5e9 ;
+        filter: blur(100px);
+        z-index: 0;
+        opacity: 60%;
+    }
+    .blur3
+    {
+       
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        height: 300px;
+        width: 300px;
+        background-color:  #0ea5e9 ;
+        filter: blur(100px);
+        z-index: 0;
+        opacity: 40%;
+    }
+

@@ -1,0 +1,39 @@
+.end
+{
+    position: absolute;
+        z-index: 2;
+        background-color:  rgb(0, 29, 56);
+        color: white;
+        border-radius: 20px;
+        text-align: center;
+        padding: 60px 80px;
+        gap: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border: 2px solid #001e24;
+} 
+
+.wrong
+    {
+        font-size: 36px;
+        font-weight:400;
+    }
+
+.start, .topic
+    {
+        background-color: #ffffff79;
+        color: white;
+        border-radius: 30px;
+        min-height: 50px;
+        min-width: 160px;
+        font-size: 22px;
+        border: 2px solid #000000;
+    }
+    .start:hover, .topic:hover
+    {
+        cursor: pointer;
+        background-color: rgba(255, 255, 255, 0.61);
+        color: rgba(0, 21, 32);
+    }
